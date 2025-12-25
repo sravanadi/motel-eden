@@ -1,0 +1,449 @@
+.booking-page {
+    padding-top: 120px;
+    background-color: #F8FAFC;
+    /* Very light grey/white background */
+    min-height: 100vh;
+    color: #1F2937;
+    padding-bottom: 4rem;
+}
+
+.booking-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.text-dark {
+    color: #1F2937;
+}
+
+.text-primary-dark {
+    color: #00BCD4;
+}
+
+.booking-h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.booking-sub {
+    color: #64748B;
+    margin-bottom: 3rem;
+}
+
+/* Steps Indicator */
+.steps-indicator {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.step-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    opacity: 0.6;
+    transition: all 0.3s;
+}
+
+.step-item.active {
+    opacity: 1;
+    border-color: #00BCD4;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    background-color: #E0F2FE;
+}
+
+.step-item.completed {
+    opacity: 1;
+    border-color: #E2E8F0;
+}
+
+.step-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #64748B;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+}
+
+.step-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Grid Layout */
+.booking-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+/* Main Area */
+.step-title {
+    margin-bottom: 1.5rem;
+    font-size: 1.25rem;
+}
+
+.form-group-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.date-input {
+    padding: 0.75rem;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.step-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.step-actions.right {
+    justify-content: flex-end;
+}
+
+.btn-next,
+.btn-back {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-next {
+    background-color: #00BCD4;
+    color: white;
+}
+
+.btn-next:disabled {
+    background-color: #CBD5E1;
+    cursor: not-allowed;
+}
+
+.btn-back {
+    background-color: transparent;
+    color: #64748B;
+}
+
+/* Room Cards */
+.room-card {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    display: flex;
+}
+
+.room-card.selected {
+    border-color: #00BCD4;
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.15);
+}
+
+.room-img {
+    width: 240px;
+    position: relative;
+}
+
+.room-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tag-left {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: #1F2937;
+    color: white;
+    font-size: 0.6rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.room-info {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.room-header-flex {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.room-header-flex h3 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.stars {
+    color: #00BCD4;
+    font-size: 0.8rem;
+}
+
+.room-desc {
+    font-size: 0.85rem;
+    color: #64748B;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.feature-pill {
+    display: inline-block;
+    background: #F1F5F9;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+    color: #475569;
+}
+
+.room-footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.price {
+    font-size: 0.9rem;
+}
+
+.price strong {
+    font-size: 1.25rem;
+}
+
+.btn-select {
+    padding: 0.5rem 1.5rem;
+    border: 1px solid #E2E8F0;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-select.active {
+    background: #00BCD4;
+    color: white;
+    border-color: #00BCD4;
+}
+
+/* Sidebar */
+.summary-card {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.summary-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.icon-box {
+    width: 32px;
+    height: 32px;
+    background: #F0F9FF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00BCD4;
+    border-radius: 6px;
+}
+
+.summary-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    color: #94A3B8;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.summary-val {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.1rem;
+}
+
+.summary-sub {
+    font-size: 0.75rem;
+    color: #00BCD4;
+}
+
+.divider {
+    height: 1px;
+    background: #E2E8F0;
+    margin: 1.5rem 0;
+}
+
+.cost-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #64748B;
+    margin-bottom: 0.5rem;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    font-weight: 700;
+    align-items: center;
+}
+
+.total-price {
+    font-size: 1.5rem;
+    color: #00BCD4;
+}
+
+.btn-confirm-booking {
+    width: 100%;
+    background: #2563EB;
+    /* Bright Blue */
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    cursor: pointer;
+}
+
+.secure-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.7rem;
+    color: #94A3B8;
+    margin-top: 1rem;
+}
+
+/* Payment Visual */
+.payment-card-visual {
+    background: #1F2937;
+    color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.visa-logo {
+    font-style: italic;
+    font-weight: 800;
+    font-size: 1.2rem;
+    text-align: right;
+}
+
+.card-number {
+    font-family: monospace;
+    font-size: 1.25rem;
+    margin: 1.5rem 0;
+    letter-spacing: 2px;
+}
+
+.card-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+@media (max-width: 1024px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    /* Move sidebar to bottom or maybe keep side-by-side if screen wide enough? 
+       For now, stacking is safer on smaller tablets */
+}
+
+@media (max-width: 768px) {
+    .booking-page {
+        padding-top: 100px;
+        padding-bottom: 6rem;
+        /* Extra space for potential bottom actions */
+    }
+
+    .booking-h1 {
+        font-size: 2rem;
+    }
+
+    .steps-indicator {
+        display: none;
+        /* Hide full steps on mobile */
+    }
+
+    /* Maybe show a simplified step text? */
+    .mobile-step-text {
+        display: block;
+        font-size: 0.9rem;
+        color: #64748B;
+        margin-bottom: 1.5rem;
+        font-weight: 600;
+    }
+
+    .form-group-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .room-card {
+        flex-direction: column;
+    }
+
+    .room-img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .room-info {
+        padding: 1rem;
+    }
+
+    .room-footer-flex {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .price {
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+
+    .btn-select {
+        width: 100%;
+        text-align: center;
+    }
+
+    .payment-card-visual {
+        max-width: 100%;
+    }
+}

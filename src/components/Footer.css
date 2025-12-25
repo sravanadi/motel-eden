@@ -1,0 +1,31 @@
+.site-footer {
+    background-color: #B0B3B8;
+    /* Greyish tone from image */
+    color: #fff;
+    padding: 1.5rem 0;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: auto;
+    /* Push to bottom if flex column */
+}
+
+/* If the footer is supposed to match the bottom bar in the image exactly */
+.site-footer {
+    background-color: #A0A4AA;
+    color: #444;
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 0.7;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+}
